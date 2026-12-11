@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -l \"global-error\")",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"npm run dev\")"
+    ]
+  }
+}
