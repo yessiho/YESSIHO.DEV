@@ -260,6 +260,7 @@ export default function Home() {
               <Tag>Node.js</Tag>
               <Tag>Elixir</Tag>
               <Tag>Python</Tag>
+              <Tag>PHP</Tag>
               <Tag>n8n</Tag>
               <Tag>PostgreSQL</Tag>
               <Tag>Playwright</Tag>
@@ -391,6 +392,7 @@ export default function Home() {
                       "Node.js / Express.js",
                       "Elixir",
                       "Python / Django",
+                      "PHP",
                       "REST APIs · PostgreSQL",
                       "Git · GitHub · Docker",
                     ].map((s) => <li key={s}>{s}</li>)}
@@ -556,6 +558,7 @@ export default function Home() {
               <Tag>Next.js / React</Tag>
               <Tag>Node.js / Express</Tag>
               <Tag>Elixir</Tag>
+              <Tag>PHP</Tag>
               <Tag>Python / Django</Tag>
             </div>
           </div>
