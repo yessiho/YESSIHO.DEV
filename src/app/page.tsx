@@ -258,6 +258,7 @@ export default function Home() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Tag>Next.js</Tag>
               <Tag>Node.js</Tag>
+              <Tag>Elixir</Tag>
               <Tag>Python</Tag>
               <Tag>n8n</Tag>
               <Tag>PostgreSQL</Tag>
@@ -388,6 +389,7 @@ export default function Home() {
                       "JavaScript / TypeScript",
                       "React.js / Next.js",
                       "Node.js / Express.js",
+                      "Elixir",
                       "Python / Django",
                       "REST APIs · PostgreSQL",
                       "Git · GitHub · Docker",
@@ -553,6 +555,7 @@ export default function Home() {
               <Tag>JavaScript / TypeScript</Tag>
               <Tag>Next.js / React</Tag>
               <Tag>Node.js / Express</Tag>
+              <Tag>Elixir</Tag>
               <Tag>Python / Django</Tag>
             </div>
           </div>
