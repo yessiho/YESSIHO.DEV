@@ -237,7 +237,7 @@ export default function Home() {
             <div className="flex items-center gap-4 mb-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/SAVE.JPEG"
+                src="/SAVE.jpeg"
                 alt="Yessiho Gbenahon Peter"
                 width={64}
                 height={64}
@@ -356,7 +356,7 @@ export default function Home() {
               <div className="rounded-xl overflow-hidden border border-line aspect-[4/5] bg-surface">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/SAVE.JPEG"
+                  src="/SAVE.jpeg"
                   alt="Yessiho Gbenahon Peter"
                   className="w-full h-full object-cover object-top"
                 />
